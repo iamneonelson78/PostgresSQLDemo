@@ -1,0 +1,51 @@
+# Build output (recursive)
+**/[Bb]in/
+**/[Oo]bj/
+**/[Dd]ebug/
+**/[Rr]elease/
+**/out/
+**/TestResults/
+
+# .NET user/local files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / VS Code / Rider
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.sln.iml
+
+# NuGet packages/artifacts
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+
+# Logs and diagnostics
+*.log
+*.tmp
+*.cache
+
+# Web assets (restorable)
+**/wwwroot/lib/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env/secrets
+.env
+.env.*
+secrets.json
+
+# Aspire and container-generated files
+aspire-manifest.json
+*.tar
